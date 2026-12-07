@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:26:11.601Z",
+  "generatedAt": "2026-12-07T17:01:40.216Z",
   "mix": {
     "nigeria": 0.7,
     "international": 0.3,
@@ -31,22 +31,6 @@
       "region": "Nigeria"
     },
     {
-      "title": "How Does Rice University Rank Among America's Best Colleges? - U.S. News & World Report",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZWExUN1pQWUNRM2ZYZXVfb3RvaG9zNTdoNjlsVmVFQlVSaS1RYlpwbmItbjZwSTJsM25kSDZ5RTNsNnduRXlZc3pjdWw4ZlkyR016N1VjblFXdw?oc=5",
-      "source": "U.S. News & World Report",
-      "publishedAt": "Fri, 04 Dec 2026 06:04:05 GMT",
-      "description": "How Does Rice University Rank Among America's Best Colleges? &nbsp;&nbsp; U.S. News & World Report",
-      "region": "International"
-    },
-    {
-      "title": "NCCE Approves 20 Colleges of Education to Award Degrees - Voice of Nigeria",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM1g3c2dZbHgyejVtclJKdXJtM2JSeVpjdHZobkw4cl94bWFMdEUwUkRjQ0pMNjlnT2M1ZGRpbzd6VXRvaS10VGtzWEl5LTNLMEJwam92cGFBa2xEUlh3cHh5SGJndWdPcVlHYWpKWkNZbkJRXzZtTE1RLU1mVXg2TQ?oc=5",
-      "source": "Voice of Nigeria",
-      "publishedAt": "Wed, 02 Dec 2026 09:23:21 GMT",
-      "description": "NCCE Approves 20 Colleges of Education to Award Degrees &nbsp;&nbsp; Voice of Nigeria",
-      "region": "Nigeria"
-    },
-    {
       "title": "Governor DeWine Announces $6.5 Million in Safety and Security Support for Colleges and Universities - Ohio Governor Mike DeWine (.gov)",
       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSVMycHBQT2UwdTUzUC1qendZTjRUVDh1dlEyYVZZVzA5SncwaWoxQURnSHNJa2hVc2dNLWhtR05yRTFpUXNETDFjcnJRRnd5enZ2SjBTMG1VOGhWa2NEbk91VmJieHo3M2M4a2dqUVJxXzg4VHVfWTEzYnAtTXJ3enFFblp1U0ltdkdVNExwYnZab1B2Y0Q5cm14enJHWGVTR2R1Q2pzX1BMWXc5emFQTUtKc2xZdVpCQVJnZlFUN1JUbU41RkV0dk9fbWEyOGJZZUV6aGVPUEI4Q29wMTR1UF81TTM1VEJybDJjcklQX0lvVmRZV2lDazBzTG82Zw?oc=5",
       "source": "Ohio Governor Mike DeWine (.gov)",
@@ -63,11 +47,27 @@
       "region": "Nigeria"
     },
     {
-      "title": "Christian College, Trade School, or a Combination? - The Gospel Coalition",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xTUlKbF9DTmZqZ3A3MEI2VndxWFpBNHhHWW00eEMwVzN4X0lKclljcEdab3d0Vm9jRHFmTzA0eHVfWWJSc3pzdGQ1QzdRR2JNbjRVeVp5akl2Q2V5X3hkTTE1YjlRemFzd1Z4anJKdmN3ay1DZjM4eXRrTVA2dWc?oc=5",
-      "source": "The Gospel Coalition",
-      "publishedAt": "Wed, 02 Dec 2026 05:03:00 GMT",
-      "description": "Christian College, Trade School, or a Combination? &nbsp;&nbsp; The Gospel Coalition",
+      "title": "Oregon higher education leaders hot and cold on Gov. Kotek’s proposed budget - Jefferson Public Radio",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY3RTTDhubTlpcnFodjQ3RlJVQ1dFOTl6Q2tmQUdjR3BSS1JjUWxLVUhrMGpMUUxhcWN3VTMtRl9JMEcxakJfckxOeGZ0TWw0WDBjUXFRQnR0RF9jM0phZzZZSHR3RlV3aVpKOEw4d1hXSmJpcFktblNfNXYweDdCUzR2SnVjd3lOcDJ3S0ZxZjBTQjlGcTliOVdqazZyTDIyYWlyT0llcDJ2VWJJcGVSbnhZVUFlNHNmT2JmWU5Ra0xBSW5T?oc=5",
+      "source": "Jefferson Public Radio",
+      "publishedAt": "Sat, 05 Dec 2026 15:57:00 GMT",
+      "description": "Oregon higher education leaders hot and cold on Gov. Kotek’s proposed budget &nbsp;&nbsp; Jefferson Public Radio",
+      "region": "International"
+    },
+    {
+      "title": "NCCE Approves 20 Colleges of Education to Award Degrees - Voice of Nigeria",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM1g3c2dZbHgyejVtclJKdXJtM2JSeVpjdHZobkw4cl94bWFMdEUwUkRjQ0pMNjlnT2M1ZGRpbzd6VXRvaS10VGtzWEl5LTNLMEJwam92cGFBa2xEUlh3cHh5SGJndWdPcVlHYWpKWkNZbkJRXzZtTE1RLU1mVXg2TQ?oc=5",
+      "source": "Voice of Nigeria",
+      "publishedAt": "Wed, 02 Dec 2026 09:23:21 GMT",
+      "description": "NCCE Approves 20 Colleges of Education to Award Degrees &nbsp;&nbsp; Voice of Nigeria",
+      "region": "Nigeria"
+    },
+    {
+      "title": "How Does Sacred Heart University Rank Among America's Best Colleges? - U.S. News & World Report",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fNkdzdWFOQVBFRWN6R3k5SW5uN01ZMGg0WkhfYkYyOTVQUWswMDZmVjBJZGZOdVNtS2NxNG04MjVDZFpTRDZGdFBZTV9GV2RWa1piMmZuQmoyWXNiRFV1TEh0YXo3NGRkcnFnT1hqMm1vUms?oc=5",
+      "source": "U.S. News & World Report",
+      "publishedAt": "Mon, 07 Dec 2026 08:19:50 GMT",
+      "description": "How Does Sacred Heart University Rank Among America's Best Colleges? &nbsp;&nbsp; U.S. News & World Report",
       "region": "International"
     },
     {
@@ -79,11 +79,27 @@
       "region": "Nigeria"
     },
     {
-      "title": "How a small secretarial school in New Hampshire became one of the nation’s largest universities - Boston.com",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWlQ2bnNNVXZMaDE5cHJGc2ZWYTNvcmlCbVJZNHNVU1BpTGlHZVJjRW4ycnk3NFl6R3FyTk5tZ3pBVGZWNXF1MmhxRklBdXoyb3B4cHc3d2Q4SG1RQ3hHa0otX2ZkME9rYzhlZEt5NFlSSXB0eGZ2UnRfTndWbFVva2RFZnhvWUl1QVdpSlg2VUZqbDlld2EtN25YY2kyaUpFZEtuNER3aGZROVFtVG5qWHhwWnd5UzhYM1EtTW5JZjRDdm41RmlzMmpzbTh0UDFoLXJWR2E5dEJiTV9KemJvMUVQWHRPQQ?oc=5",
-      "source": "Boston.com",
-      "publishedAt": "Sat, 05 Dec 2026 08:52:03 GMT",
-      "description": "How a small secretarial school in New Hampshire became one of the nation’s largest universities &nbsp;&nbsp; Boston.com",
+      "title": "URI ranked top New England-based school for military veterans by Military Times – Rhody Today - The University of Rhode Island",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWItM19mUHNxTHhuUF9iYjhxZWZKUVZCYjAwUFducUZzNXVpem40RWpkaHJaSngwVFA4dHR4Vjcwd0hHVEE5M2N5TXVtakJsNEx0TEhGc1VLanlnNHRTMFR5MzlEa2xPc0xPcUJlbUhDdWUyZTRZNC1BTmU5aHAtc1ZybW5rM211RmVFN2NUeU82TlBLVF9uU2J0TEpNeTFVSXpoMmYxUmhRb0RNM1ZhZXVSYw?oc=5",
+      "source": "The University of Rhode Island",
+      "publishedAt": "Tue, 01 Dec 2026 14:36:28 GMT",
+      "description": "URI ranked top New England-based school for military veterans by Military Times – Rhody Today &nbsp;&nbsp; The University of Rhode Island",
+      "region": "International"
+    },
+    {
+      "title": "Mastercard Partners NELFUND to Digitise Student Financing in Nigeria - TechAfrica News",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSk1rNHEyOGVMODFnYmdtR05Qb0dYS2dTb1A4QjhPNEhlOW1IUVRUSnF3UlRmWGh1Y28wQkFQYmZIcVpMc2tsMWNKZjVfdDRRZm1tZl96S082NlZmSXNuNDNmcnpFM1hWR3VkWWM3cTJhUUZGZDZHbU51TFZSYnk5VDFPb01LSGgxSWVKcU5XMENjLTE2VDlV?oc=5",
+      "source": "TechAfrica News",
+      "publishedAt": "Fri, 04 Dec 2026 07:23:21 GMT",
+      "description": "Mastercard Partners NELFUND to Digitise Student Financing in Nigeria &nbsp;&nbsp; TechAfrica News",
+      "region": "Nigeria"
+    },
+    {
+      "title": "Is Full Sail University Worth the Cost? Tuition, Value, and Career Outcomes - Full Sail University",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSm9mR1VwT3ZSdjQ5cTlfUEFWZmR5M1FvMG9XNDdYa1FfTHVhWHNqMjdXWW9LZFdlSnJ3bWlMbmNmam1paTlXRnQzenJzQjVTbm5iNDdLU1g3UHNNWmN3eEZoV1VjNU9MdFFobnR0Q0l4d0VFa091RXZIM0o1QTZLMnJra0NVNF9SMldlN0QxTWY3WjFOeWlvZl9tcTV3bTRiTlJPQ0prb0ZFbDJaOGJN?oc=5",
+      "source": "Full Sail University",
+      "publishedAt": "Thu, 03 Dec 2026 12:57:12 GMT",
+      "description": "Is Full Sail University Worth the Cost? Tuition, Value, and Career Outcomes &nbsp;&nbsp; Full Sail University",
       "region": "International"
     },
     {
@@ -95,19 +111,11 @@
       "region": "Nigeria"
     },
     {
-      "title": "Thomas Jefferson University clears key hurdle in creating Delaware’s first medical school - WHYY",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUWIxbTIzQ090ZWNHdXo4UkI2VmU0M3NURDNYMlE3ZnZaY29XVG9iZGFaa0ZzRnZHQ05mRzhxdm80cV85SHc1N3NWM3NTOXBCQTNDMGFsX0RHOVJYX29KZFdTZm1rNEs5VGljTFVzQ1lWTE05cktyelJJVUlvbkotNldJWmVKb0RZcHQ4aQ?oc=5",
-      "source": "WHYY",
-      "publishedAt": "Fri, 04 Dec 2026 10:01:02 GMT",
-      "description": "Thomas Jefferson University clears key hurdle in creating Delaware’s first medical school &nbsp;&nbsp; WHYY",
-      "region": "International"
-    },
-    {
-      "title": "Canadian WES, ICAS suspend evaluation of credentials for four Nigerian universities - Premium Times Nigeria",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUlB4d1pCYUNhcm9PT2VNdUFqSW1jQllSRzkxNE11TEY2WkdoTzVnQ2w5Smd1Ym5pQjFURVVfc0RBU2s0LTZsaDc1YVU4RUxKTGd3RTB0RTdyU0htbHRUY1YtWmg5S3oyYThiMUlhT0dWeWQtUzdkU1lIQjI4Nnp4NWtBTVpReHFqVk9IbEpJUVhaM3RjbmxGWnItS0szSkx2T2JsWGFfZ1dFaW5WRk9TYTRjSlZaa01JMXYxMG13SDFwRmt6YXhCT1RJNzJpQjBiVTk2aFZR?oc=5",
-      "source": "Premium Times Nigeria",
-      "publishedAt": "Sun, 29 Nov 2026 16:16:41 GMT",
-      "description": "Canadian WES, ICAS suspend evaluation of credentials for four Nigerian universities &nbsp;&nbsp; Premium Times Nigeria",
+      "title": "NESG: Nigeria Spends Just 0.8% Of GDP On Education, Health, Social Protection - Arise News",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc1Q0R1lyVlZWTURwdGg0TU5Ld0h3ZGR0SE44MThTdUkya2VVTjk1SWc5TkZPN1pKLUk0VjNpY1ZSTVNuV05XWmtSTEFfU3l4cFpsR01pbFZQd3FsbXpkNjFtRk91RUZlZnRFNkY1bENwT3VZaHdWbDU3Ykg1blY3ak1Xbk54X3ZPZmxvMWVFN0lpbUN1RksybmFMUQ?oc=5",
+      "source": "Arise News",
+      "publishedAt": "Mon, 07 Dec 2026 06:30:36 GMT",
+      "description": "NESG: Nigeria Spends Just 0.8% Of GDP On Education, Health, Social Protection &nbsp;&nbsp; Arise News",
       "region": "Nigeria"
     },
     {
@@ -119,27 +127,27 @@
       "region": "Nigeria"
     },
     {
-      "title": "Nigerian Education: Between Beautiful Policies and Poor Implementation -By Tolulope Sobiye Ogunbowale - Opinion Nigeria",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSG1GYzBQencxR3dXamg4N0tHQWNPT05OT3o1OFduX29wUEZuVFNPQWlpTTNSSjIwRjNvdDQ2TzVlWlRGME1sODFVT2s2RFFNRGdhbVV1b2NLM0NqYTBtTEh4OEg1T0U1VkhsTTYxU1lOZGF6ZTFqUHBUOTBQZnl5T2xLTG0tdUdLTTdJb0p4YldkME5PVGUzUXk3bEdqZmxyLXZqbEdmRDEyQkpfeVRSRWJoNHA0YnBseTItY25ibnp2Rm1kV1BZbmc0SQ?oc=5",
-      "source": "Opinion Nigeria",
-      "publishedAt": "Mon, 30 Nov 2026 06:00:08 GMT",
-      "description": "Nigerian Education: Between Beautiful Policies and Poor Implementation -By Tolulope Sobiye Ogunbowale &nbsp;&nbsp; Opinion Nigeria",
+      "title": "Nigeria, UK join forces to tackle skills gap, expand education access - The Sun Nigeria",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcGVpUC1hT3ZhWW1CQ2pCQm1EN1B5dDZTbU1SRW92VTVjNzVlLWIya3dLekhxaERhNDhvcm9NYVIwRkphWVNvemg3Q2k1WFp3ZUNwaUhMaGMxdVM3UHdmd2NKbkZDV3VXQzBHSVRpcHlHZUt6SFRQZG5fXzUtLTg3NUNJTUhWM1g5MTY1ZkNYSQ?oc=5",
+      "source": "The Sun Nigeria",
+      "publishedAt": "Mon, 07 Dec 2026 11:20:36 GMT",
+      "description": "Nigeria, UK join forces to tackle skills gap, expand education access &nbsp;&nbsp; The Sun Nigeria",
       "region": "Nigeria"
     },
     {
-      "title": "Young Nigerians going off campus and getting online as social media industry booms - NPR",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYXpDLUY0XzhsVnBFcDNqVjlVcy11Y2ZkeWhJTVd4c2hpRjExYkdoM0JqampLQldrOHB2TlJ2elVNeWYxcGJFVXFudzc4OUtkMnhQU29jcUJyck9FMDJTekVRVDhLdWhORkMxU0E0cjdoMmRlLVFvVUFrVExxYU80SXZ1T2V0aW1ZaFpDLWJBS2F0bGh4SGJ3OGdSbjdaUkkxZHF2bDl2N0VhdWpWUGRUdkk5TUZZOXp1VGpqM21NUVVSc0cxemc?oc=5",
-      "source": "NPR",
-      "publishedAt": "Sat, 05 Dec 2026 22:48:43 GMT",
-      "description": "Young Nigerians going off campus and getting online as social media industry booms &nbsp;&nbsp; NPR",
+      "title": "University of Birmingham to Kick Off AI, Digital Media Courses in Nigeria 2027 - Business Post Nigeria",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV2Z2TEZwUHFhbDVUdkNWSUI0bzlwSm9lTExYT2lwQnMtTmZ1SXhhTzZlajVmNlBXcFEzT0VLNGR3WmZTbTRnb3pFS19ycXE4NHZQOTJKb3RZN0loaDlZNWt3NTBWbF9jNEVZbENuWmF6M2FpdTFNYUZ2Q2RwWmlqR0tXSktyMDBUbE94RkFzb2dmZDY5VWI4dEwzQmlvMFBzaF82WXJOejVrTnBid1ozTEdB?oc=5",
+      "source": "Business Post Nigeria",
+      "publishedAt": "Mon, 07 Dec 2026 16:18:49 GMT",
+      "description": "University of Birmingham to Kick Off AI, Digital Media Courses in Nigeria 2027 &nbsp;&nbsp; Business Post Nigeria",
       "region": "Nigeria"
     },
     {
-      "title": "Mastercard Partners NELFUND to Digitise Student Financing in Nigeria - TechAfrica News",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSk1rNHEyOGVMODFnYmdtR05Qb0dYS2dTb1A4QjhPNEhlOW1IUVRUSnF3UlRmWGh1Y28wQkFQYmZIcVpMc2tsMWNKZjVfdDRRZm1tZl96S082NlZmSXNuNDNmcnpFM1hWR3VkWWM3cTJhUUZGZDZHbU51TFZSYnk5VDFPb01LSGgxSWVKcU5XMENjLTE2VDlV?oc=5",
-      "source": "TechAfrica News",
-      "publishedAt": "Fri, 04 Dec 2026 07:23:21 GMT",
-      "description": "Mastercard Partners NELFUND to Digitise Student Financing in Nigeria &nbsp;&nbsp; TechAfrica News",
+      "title": "Alausa seeks UK-Nigeria collaboration on student loans, teacher development - Punch Newspapers",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM24xZy1kYTR1c3V3M3NlSHRrSzF5a19uLW1ib09WeDJQYTc4aEFsNVV2N052bFRnLWdFbG84UHZIRE1ma3pKdGNBVVdGMi05SF9DU1FBanUwTGNZeG5ubWZ0SzMxZ1RuaXpmbkc4SUJJREZxa2QtSFdCYWdOajVsbE5pRXVWMDliVldqb3puSHJxWGMxR1JEczg4VQ?oc=5",
+      "source": "Punch Newspapers",
+      "publishedAt": "Mon, 07 Dec 2026 14:28:03 GMT",
+      "description": "Alausa seeks UK-Nigeria collaboration on student loans, teacher development &nbsp;&nbsp; Punch Newspapers",
       "region": "Nigeria"
     },
     {
@@ -156,14 +164,6 @@
       "source": "Business News Nigeria",
       "publishedAt": "Sun, 06 Dec 2026 09:53:41 GMT",
       "description": "NAEA 2026 highlights need for greater investment in Nigeria’s education sector &nbsp;&nbsp; Business News Nigeria",
-      "region": "Nigeria"
-    },
-    {
-      "title": "Echono’s growing legacy: How TETFund is reshaping Nigeria’s tertiary education landscape - The Guardian Nigeria News",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPamFIVTJ1dTlyUTB1ckpGWkhRVnphZUR2ejBzbTVmRV83ZGUteGlBQkcwV2haTmJLWFAxRFJ4Q2NVX00tSlRlQVdzem5CVFpiOXRjZ2FvN3RaS2VLNWQwUS01THhOd2cxZFlpWHdOZU9KYWFPUWxlbHN2akhSS1RFdzhiaWQ1UXBJdWJkc2l4R2d3SnNQc3R0MGRwYUh4RjlueWZHZzRqZTVBdXg4QjFtTXA0UnJla2dDc3A1NlZ5Rk9Odw?oc=5",
-      "source": "The Guardian Nigeria News",
-      "publishedAt": "Sat, 05 Dec 2026 03:00:25 GMT",
-      "description": "Echono’s growing legacy: How TETFund is reshaping Nigeria’s tertiary education landscape &nbsp;&nbsp; The Guardian Nigeria News",
       "region": "Nigeria"
     }
   ]
