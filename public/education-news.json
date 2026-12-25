@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:29:33.257Z",
+  "generatedAt": "2026-12-25T12:15:22.792Z",
   "mix": {
     "nigeria": 0.7,
     "international": 0.3,
@@ -15,11 +15,11 @@
       "region": "Nigeria"
     },
     {
-      "title": "How Does Rice University Rank Among America's Best Colleges? - U.S. News & World Report",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZWExUN1pQWUNRM2ZYZXVfb3RvaG9zNTdoNjlsVmVFQlVSaS1RYlpwbmItbjZwSTJsM25kSDZ5RTNsNnduRXlZc3pjdWw4ZlkyR016N1VjblFXdw?oc=5",
-      "source": "U.S. News & World Report",
-      "publishedAt": "Tue, 22 Dec 2026 10:39:05 GMT",
-      "description": "How Does Rice University Rank Among America's Best Colleges? &nbsp;&nbsp; U.S. News & World Report",
+      "title": "Life on the enrollment cliff: Hungry colleges and cost-conscious high school seniors - Pittsburgh Post-Gazette",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRFpfOFYxSWhBNWNpeHBZM3JKbnlYUnpwbDFhdXk2VENpQ2xDV3I0QUVTaU9LaUJiMGFQRk1EemlKYVQwSGlWQ212Q1JoaWlkMVdPR0syYXYtQ2VJdmJXREdRNXczNFdNQ2djMkpVbG5qQUg3VGdyR0lza1RmcWdQRGxzNkVPWHhuYkYycTF4emVHVGpFMDJ5RU1QemNWU2RhcjhZSWNFSlNnWkZObHgzb3hJWDI5Q0RNTy1vT1lBdS1Hcm8?oc=5",
+      "source": "Pittsburgh Post-Gazette",
+      "publishedAt": "Fri, 25 Dec 2026 09:00:00 GMT",
+      "description": "Life on the enrollment cliff: Hungry colleges and cost-conscious high school seniors &nbsp;&nbsp; Pittsburgh Post-Gazette",
       "region": "International"
     },
     {
@@ -31,11 +31,43 @@
       "region": "Nigeria"
     },
     {
+      "title": "How Does Baylor University Rank Among America's Best Colleges? - U.S. News & World Report",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GbzBpLUstUjQyR3VvS1EweWJGSzZ0RGNOZHdkbUZSRVBkNGQtMTF5bk5NSUlGaVkySkI4bU9UY3RzblR6QldWSjJCX2hRcm9oV3hBeWVSV3dDa1N0aFFkTVhKY3d4aWRydkVB?oc=5",
+      "source": "U.S. News & World Report",
+      "publishedAt": "Thu, 24 Dec 2026 06:37:18 GMT",
+      "description": "How Does Baylor University Rank Among America's Best Colleges? &nbsp;&nbsp; U.S. News & World Report",
+      "region": "International"
+    },
+    {
+      "title": "Sterling Bank bridges Nigeria’s education financing gap in new Edubanc deal - Premium Times Nigeria",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQnRPb2FoSEFkNnRTenJaNmRkeHFQQ0l1NnZKV3VIeWt3NU5CbGp3OUMxSE1uRkxwR0NIRVFfbUJ5bzdwclpjV1BFREptMm5rS1haRFBZNURyQjItZ0ZUWG1qNXJpbGRuckpyUHJtRlpaTFdVODI5a3EzOWNrTkctV3daTFM0aERpOTB1QUdtRHI0RFUyYlNLRE1HNFM2YzluUUU3N045ZzNVT1c0X3d0TjBHNHk1NC1XUTVmMzZ4ak5wTVF1?oc=5",
+      "source": "Premium Times Nigeria",
+      "publishedAt": "Mon, 21 Dec 2026 07:00:04 GMT",
+      "description": "Sterling Bank bridges Nigeria’s education financing gap in new Edubanc deal &nbsp;&nbsp; Premium Times Nigeria",
+      "region": "Nigeria"
+    },
+    {
       "title": "University of Minnesota freezes admissions in school psychology graduate programs - MPR News",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcHRGazRmNDBHMW1VU2JwRHVYaXdETi1JUUtTLUFHM1M2OFVYMEQwalZDSDZYT1E3dlRuRHpUalNoWGduM0dwazBxT0hDLUhnOEZLSUZkc3JVMWFRZ2dpWDRIVll2am5oRlh4R1o5d2dWc0M1bVktZHUxbnlxdjE3ZXBla0oxYVVrVXdQV1pFN0JaWVJSdW1zd2pzam9hYjl3Ui1PbzU4RkJraElneGN4RkpFVmZyM3B6VUZVN0NkM1NreG5qRGc?oc=5",
       "source": "MPR News",
       "publishedAt": "Tue, 22 Dec 2026 22:31:00 GMT",
       "description": "University of Minnesota freezes admissions in school psychology graduate programs &nbsp;&nbsp; MPR News",
+      "region": "International"
+    },
+    {
+      "title": "University Of Ibadan Tops Nigeria’s Tertiary Institutions Ranking - Channels Television",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdEgxXzc3bDF5WDluQTZMVlVNckt1a1QxY2NCZnl4dEJmR0xhSi1hWnp1WWRaelBCZlNnY0M1VldFVFNYdW5wMzIzdFIzd2ZDZTRVN3ZTbl94dFdnWDlxMUZMNkFubUJYcHVQWnUyWHlwV2dubXYtSGlwMHFWdnFRV3V6NzVfcnpxQ2tYOHhxTmIzN0tMd3poT1c4UDRRYlZleDFHSl9n?oc=5",
+      "source": "Channels Television",
+      "publishedAt": "Wed, 23 Dec 2026 10:47:01 GMT",
+      "description": "University Of Ibadan Tops Nigeria’s Tertiary Institutions Ranking &nbsp;&nbsp; Channels Television",
+      "region": "Nigeria"
+    },
+    {
+      "title": "More students are applying to college Early Decision. Here's why 5 Long Island seniors committed to their 'dream school.' - Newsday",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY3lRTnFBNGc3NXpoN3Mta1RTTE11X3VYd2I1RDdRWkZHS21xUXZVeUp6d3hCclJPMFFROFBDM2JEY3c3OXRDNnNuejgtNW9PZFJEcy0zdXpBeFM4T0lCZW5lUmlSWlVHMWR4Tmp1RzdBUnhONE5kWnQyY2hDbldsMnlaRE1PUGNWZFdHYnFaYWFiNC1j?oc=5",
+      "source": "Newsday",
+      "publishedAt": "Wed, 23 Dec 2026 14:17:32 GMT",
+      "description": "More students are applying to college Early Decision. Here's why 5 Long Island seniors committed to their 'dream school.' &nbsp;&nbsp; Newsday",
       "region": "International"
     },
     {
@@ -47,11 +79,11 @@
       "region": "Nigeria"
     },
     {
-      "title": "USC ordered to pay $25M in damages over rankings scandal - Higher Ed Dive",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcW9WcE5vNjFaWWVzYWJjSHI2TVRpQjRsRF85TC1SdmpJaS1zRnBFemhPSnE3TlRGZGlZMGwxLWFVWGM2bXJmajEtSXlSQlRaNmlXQ2ZQdmtxTXNtTW40VG1feG1QLWc1MDRtY1YwSnRGM0M1X3RmR0w5X3pZQ01Vb3JaWGp2QmhyV29yX3RmSEVJQWJxcnZodHhMeUxSdw?oc=5",
-      "source": "Higher Ed Dive",
-      "publishedAt": "Tue, 22 Dec 2026 22:22:04 GMT",
-      "description": "USC ordered to pay $25M in damages over rankings scandal &nbsp;&nbsp; Higher Ed Dive",
+      "title": "Amid Deep Cuts at the New School, Some See Progressive Legacy Threatened - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOVFRNm5neE9QaWdGOXVObFdTSVAyLTVPb1h5S2FqYkN2WTR2a05YNGpQbnpfNkRKUTNYcllOR0phUVJMaHRnWThlcV9qZTBCSFR5bjNvWW16MTU2RFhBc0d4ckNQWmFyODc1c1ZFcWJlRjNnWFQybEhvZUxlcmFJU2NB?oc=5",
+      "source": "The New York Times",
+      "publishedAt": "Mon, 21 Dec 2026 08:00:00 GMT",
+      "description": "Amid Deep Cuts at the New School, Some See Progressive Legacy Threatened &nbsp;&nbsp; The New York Times",
       "region": "International"
     },
     {
@@ -71,36 +103,12 @@
       "region": "International"
     },
     {
-      "title": "University Of Ibadan Tops Nigeria’s 2026 Tertiary Education Ranking - Arise News",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQekoxQmpyandlamZQbHdNLXp3TFlIUWJvbXJWSGVnbHNyVjFRQXBwVmlLQnJEY29NUzdOUVBtSmVONmpfMmhDaUVoejhvajhILXQ1S3ZsX1pqWnZGUmZGUHJ2YVlCNGdEcUswZFo4bDRDajNxQ2hjVW1XUmpRT1c4ajdZNEZsMTlLLVBRYWJZX1E4UQ?oc=5",
-      "source": "Arise News",
-      "publishedAt": "Thu, 17 Dec 2026 12:44:01 GMT",
-      "description": "University Of Ibadan Tops Nigeria’s 2026 Tertiary Education Ranking &nbsp;&nbsp; Arise News",
-      "region": "Nigeria"
-    },
-    {
-      "title": "Amid Deep Cuts at the New School, Some See Progressive Legacy Threatened - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOVFRNm5neE9QaWdGOXVObFdTSVAyLTVPb1h5S2FqYkN2WTR2a05YNGpQbnpfNkRKUTNYcllOR0phUVJMaHRnWThlcV9qZTBCSFR5bjNvWW16MTU2RFhBc0d4ckNQWmFyODc1c1ZFcWJlRjNnWFQybEhvZUxlcmFJU2NB?oc=5",
-      "source": "The New York Times",
-      "publishedAt": "Mon, 21 Dec 2026 08:00:00 GMT",
-      "description": "Amid Deep Cuts at the New School, Some See Progressive Legacy Threatened &nbsp;&nbsp; The New York Times",
-      "region": "International"
-    },
-    {
       "title": "From A to Z: How Tinubu’s education reforms are reshaping Nigeria’s classrooms, campuses, by Alausa - Vanguard News",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPemdCNFJxTFNxdEc4dHVDeHRDNW5adTc4QlZpeFlGWXRwaWVkSk05Ym9mdTUtdFdXVG1hZFRudmxROS1YVndISlptYXRiODZYR0pma3VGUVRSQVplcnlBNFFqd25pdGhNV2RXQXZWemRyYjdxcDNLd0I0RjB6a2pvQm84VGZJd0FaZmxPcXlDN1pJRW05SzlhQ3FhbERQOFNNNHBVRU1FVlFEQUoxMFZYeEJRLTNPTk5oZnZkQ0gtTVRHOHR4MnRBT21hd9IB0AFBVV95cUxNTGFLd1NDR2Z4dzBpZDRHVWQzbmRwMUNQTllNQlF0UWJNa29yT21wVTFkbHJvODFFWDhwN01pcmVKY1A0cktIRU93VHc1REdCODdDak85WlZGemttRkVOblZ5U21tOUYtaDUtVHlER3Z2SkloZjQ2SUdfZzFVNVd1YUdmaFR1SGpidjIyT0JPMG0yam1lMnpIUkJIcEZRcU10akQ5elJWSm1Ndno0VmdydTN6dUxhMzNTSFNxWV9MeXowMktGMGJDWVpaR1ZPZVU3?oc=5",
       "source": "Vanguard News",
       "publishedAt": "Sat, 19 Dec 2026 04:56:11 GMT",
       "description": "From A to Z: How Tinubu’s education reforms are reshaping Nigeria’s classrooms, campuses, by Alausa &nbsp;&nbsp; Vanguard News",
       "region": "Nigeria"
-    },
-    {
-      "title": "Study: Active Playful Learning boosts joy and academics in elementary classrooms - WHYY",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcXFqMXE1YTRBTUkyU3JJc2JaT2lnNElxUUdubnJrUHZvVnNyNkZNSmZNV3lNN0dOdkJuNW5KZTFia21GMUR3Mkx1MFBRYnplbEpUSDRzTXAxVnA0LWlJMm9JRmlhNHY2SVFyNEtGZHd3MzBNYUYzR091bzJNMFJIRW1KbnU?oc=5",
-      "source": "WHYY",
-      "publishedAt": "Mon, 21 Dec 2026 08:00:00 GMT",
-      "description": "Study: Active Playful Learning boosts joy and academics in elementary classrooms &nbsp;&nbsp; WHYY",
-      "region": "International"
     },
     {
       "title": "Sterling Bank, EduBanc target Nigeria’s widening education financing gap - Business News Nigeria",
@@ -111,18 +119,10 @@
       "region": "Nigeria"
     },
     {
-      "title": "Reps Fault Education Ministry Over NTI Admission Cancellation - Voice of Nigeria",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPV3pOYVN2RVozaTdRVTRSWlRVeXZzRUZ0dGNrS0VkazFUZ01BYjB0Z09ZU3NCUFRiQzluU0E2LXdTRGpCYzFKNGFxRnp3a05veVNrYkNUa3VjUml0Ym83bWR0OXRpLWpYOE1kcThSRFJ6ekhkcldUYXFaOHVnV09KcXhoeXFyU21H?oc=5",
-      "source": "Voice of Nigeria",
-      "publishedAt": "Thu, 17 Dec 2026 13:38:43 GMT",
-      "description": "Reps Fault Education Ministry Over NTI Admission Cancellation &nbsp;&nbsp; Voice of Nigeria",
-      "region": "Nigeria"
-    },
-    {
       "title": "TETFund Reaffirms Support For Nigeria’s Tertiary Education Development - https://thefact.ng/",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUHFjZUFxMGk3akp0RS1YcUZ4dGF5ZHZwVG00SUpJVFZtdmlQZk1Ia01nT29vOV9OT3IzQm81OFpSb0hVVl9XRGUyN0hvVENXVHE5anZDa2JKNFQ2cFpyN3N5WWpiRjFqTDR2dENSWkFZeHpjTWRKOVlKUWIwaEhWOHB3aEswNGtIMGpFMDdyV3dZZjg?oc=5",
       "source": "https://thefact.ng/",
-      "publishedAt": "Wed, 23 Dec 2026 13:14:07 GMT",
+      "publishedAt": "Wed, 23 Dec 2026 19:39:19 GMT",
       "description": "TETFund Reaffirms Support For Nigeria’s Tertiary Education Development &nbsp;&nbsp; https://thefact.ng/",
       "region": "Nigeria"
     },
@@ -151,19 +151,19 @@
       "region": "Nigeria"
     },
     {
-      "title": "Nigeria’s tertiary ranking first of its kind in Africa – Okebukola - Punch Newspapers",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMUVmNUc2VTVRd25jWlIwMFY4UC1NbEpmT2N2Y1FIQ0VCby1Hd3NMV21lakRqYk1aNi1pWXdqZE80eUNHT1lramJKMW5ZeUdEVkpGQThFOXZtU1pLa0dTallWaXNmZjRfXzlvb3ZLMnBYZzdfWmFzRmNYaFRWSnJLNGRLQUxpVkFOcGJYbQ?oc=5",
-      "source": "Punch Newspapers",
-      "publishedAt": "Fri, 18 Dec 2026 09:56:23 GMT",
-      "description": "Nigeria’s tertiary ranking first of its kind in Africa – Okebukola &nbsp;&nbsp; Punch Newspapers",
+      "title": "International Alert Harnesses Education, Sports for Youth Peacebuilding - Voice of Nigeria",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYlN6eFd3N1U4MFZ3TGo4Z3Q5QklHbnNnc1h3eWJoREhmRDQ3NWlzN0djVl9fbDYzbk0tTUc0NmZ3Y1V2Vk5zOXNBMUNVa2tNeGVaUjVqaXMwVjlxQXZFaU5rcEVzT1k2VnRNaWJhVUk3T05BNHhmS203NjNjcUJUUjNwUWYtTDRYSHNxbkZoSFdGc3d4?oc=5",
+      "source": "Voice of Nigeria",
+      "publishedAt": "Sun, 20 Dec 2026 07:31:10 GMT",
+      "description": "International Alert Harnesses Education, Sports for Youth Peacebuilding &nbsp;&nbsp; Voice of Nigeria",
       "region": "Nigeria"
     },
     {
-      "title": "When Two Heads Are Better Than One - Unicef",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04SThNdlB0ZmZwd203bHBIMHVkOFR3QnZPb3g4UGNxY0RQSnd3NXdmT05KaFhoaUxYU3lidktCYVhTVHpLUlJOeVM3eFR4WFpUWUR3RWQ2SmZUT1Y2YmIxVFFDYmtaRVJPWmFjLWFITUM4b1ZZb2E4?oc=5",
-      "source": "Unicef",
-      "publishedAt": "Tue, 22 Dec 2026 11:58:57 GMT",
-      "description": "When Two Heads Are Better Than One &nbsp;&nbsp; Unicef",
+      "title": "How YABATECH plans to transform Nigeria’s technical education with university status – Rector - PM News Nigeria",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRHRTUlFUc0U4MkRIZkxqU1FNQXJocERRdm1oQUhDVDlvUXhUMTlYVFBsXzJaOG05YkR2aEF5d0paelcwOHYtLTBxanVFNVNnSnZUdzhDS1ExYk05V3BtcHU5M2gwTEVMdGp1dUVGZlZsQ2E0b2JDbzVZbGM5LUtVdU1WYmd3cmNlVWNyd3o3NjMyYV9QaFVWRkZBUEFSX1JJcVZoNXFQS2JscGNoVHR2S0tlQ3lVWElqVFVDMmpISEVUT2luTGNV?oc=5",
+      "source": "PM News Nigeria",
+      "publishedAt": "Sat, 19 Dec 2026 16:00:16 GMT",
+      "description": "How YABATECH plans to transform Nigeria’s technical education with university status – Rector &nbsp;&nbsp; PM News Nigeria",
       "region": "Nigeria"
     }
   ]
